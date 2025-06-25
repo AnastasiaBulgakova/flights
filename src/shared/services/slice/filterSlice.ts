@@ -11,11 +11,11 @@ export interface FiltersState {
 type FilterKey = keyof Omit<FiltersState, 'all'> | 'all';
 
 const initialState: FiltersState = {
-  all: false,
-  noTransfers: false,
-  oneTransfer: false,
-  twoTransfers: false,
-  threeTransfers: false,
+  all: true,
+  noTransfers: true,
+  oneTransfer: true,
+  twoTransfers: true,
+  threeTransfers: true,
 };
 
 const filtersSlice = createSlice({

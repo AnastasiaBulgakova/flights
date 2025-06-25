@@ -54,7 +54,7 @@ const SideMenu: React.FC = () => {
   });
 
   return (
-    <React.Fragment>
+    <div className="sideMenu">
       <p
         style={{
           letterSpacing: '0.5px',
@@ -69,7 +69,7 @@ const SideMenu: React.FC = () => {
       <div className="sideMenuInput">
         {checkboxList}
       </div>
-    </React.Fragment>
+    </div>
   );
 };
 

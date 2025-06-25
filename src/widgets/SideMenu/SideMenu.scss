@@ -48,3 +48,10 @@ label:hover{
   label input {
     display: none;
   }
+
+  @media(max-width: 880px){
+    .sideMenu{
+      width: 100%;
+      margin-bottom: 24px;
+    }
+  }

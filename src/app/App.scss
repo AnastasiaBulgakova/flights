@@ -7,3 +7,119 @@ body{
     font-family: open;
     font-size: 13px;
 }
+ 
+  .logo-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .main-content {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .sidebar {
+    display: block;
+    margin-right: 20px;
+  }
+  
+  .mobile-filter-toggle {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #dfe5ec;
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    width: fit-content;
+    
+    cursor: pointer;
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+  
+  /* Modal for filters */
+  .filter-modal {
+    margin-left: 10%;
+    margin-right: 10%;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 8px 0px #0000001A;
+  }
+  
+  .filter-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  
+    span {
+      font-size: 18px;
+      font-weight: 600;
+    }
+  
+    img {
+      cursor: pointer;
+      width: 20px;
+      height: 20px;
+    }
+  }
+  
+  
+  @media (max-width: 880px) {
+    .main-content {
+      flex-direction: column;
+      align-items: center;
+        .hidden {
+                display: none;
+            }
+    }
+    .ticket__container{
+        width: 100%;
+        
+    }
+    .tickets{
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+  
+    .mobile-filter-toggle {
+      display: flex;
+    }
+  }
+  
+  .flex{
+    display: flex;
+    gap: 24px;
+  
+  }
+  @media (max-width: 560px) {
+      .tickets{
+          margin-left: 20px;
+          margin-right: 20px;
+      }
+      .filter-modal{
+        margin-left: 20px;
+        margin-right: 20px;
+        
+      }
+}
+@media (max-width: 370px) {
+    .tickets{
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    .filter-modal{
+      margin-left: 10px;
+      margin-right: 10px;
+      
+    }
+}
